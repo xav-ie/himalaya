@@ -41,15 +41,16 @@
     "pimalaya": {
       "flake": false,
       "locked": {
-        "lastModified": 1770914484,
-        "narHash": "sha256-kPxdpg98/EVQKLkUdiFEYWWWI1uTLWfIewyCmb4ZfpE=",
-        "owner": "pimalaya",
+        "lastModified": 1779952233,
+        "narHash": "sha256-mtloN4LaAXzSR5M65mKNGN2hV2Y87SWF+qozj/iVDK8=",
+        "owner": "xav-ie",
         "repo": "nix",
-        "rev": "23454cd59e2a32199a67f36f3b13cd5145b5ffb3",
+        "rev": "8eb24b90aadd6a961a4d5f3b619c80db81eb5005",
         "type": "github"
       },
       "original": {
-        "owner": "pimalaya",
+        "owner": "xav-ie",
+        "ref": "xav/fix-deprecation-warnings",
         "repo": "nix",
         "type": "github"
       }

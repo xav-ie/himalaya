@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     pimalaya = {
-      url = "github:pimalaya/nix";
+      url = "github:xav-ie/nix?ref=xav/fix-deprecation-warnings";
       flake = false;
     };
   };
